@@ -34,7 +34,7 @@ defmodule Example do
 
   ## Private
 
-  def private_function(a) do
+  defp private_function(a) do
     {:private, a}
   end
 end
